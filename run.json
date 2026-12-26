@@ -1,0 +1,51 @@
+{
+  "project": "quietyield-desk",
+  "network": "BNB Smart Chain (chainId 56)",
+  "verifiedAt": "2026-12-26T19:42:25.444Z",
+  "rpcUrl": "https://bsc-dataseed.binance.org",
+  "blockNumber": 141658269,
+  "contracts": {
+    "PoolVault": "0x0Eb42804BF897662aF851370eaeAdcDBEC1b97ed",
+    "Entrypoint": "0xca1e072236D231130059eeA6Bfceb7F4e9a1F0C3",
+    "ASPRegistry": "0x259C0BEa1d783c202509BD3b2688d23b8AEf58B0"
+  },
+  "latestASPRoot": "0x1faf94efa4b14eca98fe54a25cb94f875a15753875fcfd22473a0ed845f15a37",
+  "latestIPFSCID": "bafybeicvumcgr546b3atxot5jqkvxubyszwe7ctshrkzfzrgvsge2fzeeu",
+  "summary": {
+    "passed": 6,
+    "total": 6,
+    "allPassed": true
+  },
+  "checks": [
+    {
+      "name": "PoolVault bytecode live",
+      "passed": true,
+      "detail": "141 bytes"
+    },
+    {
+      "name": "Entrypoint bytecode live",
+      "passed": true,
+      "detail": "141 bytes"
+    },
+    {
+      "name": "ASPRegistry bytecode live",
+      "passed": true,
+      "detail": "141 bytes"
+    },
+    {
+      "name": "PoolVault.aspRegistry() == ASPRegistry",
+      "passed": true,
+      "detail": "0x259C0BEa1d783c202509BD3b2688d23b8AEf58B0"
+    },
+    {
+      "name": "ASPRegistry.latestASPRoot() non-zero",
+      "passed": true,
+      "detail": "0x1faf94efa4b14eca98fe54a25cb94f875a15753875fcfd22473a0ed845f15a37"
+    },
+    {
+      "name": "ASPRegistry.latestIPFSCID() active",
+      "passed": true,
+      "detail": "bafybeicvumcgr546b3atxot5jqkvxubyszwe7ctshrkzfzrgvsge2fzeeu"
+    }
+  ]
+}
