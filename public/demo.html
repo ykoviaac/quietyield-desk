@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuietYield Desk — Narrated Demo Video</title>
+    <meta name="description" content="Narrated demo of QuietYield Desk: compliant private yield and treasury desk on BNB Chain built around 0xbow Privacy Pools v2, with live mainnet ASP verification." />
+    <style>
+      :root { color-scheme: dark; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #080c14; color: #e6edf7; font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+      main { max-width: 1120px; margin: 0 auto; padding: 28px 18px 48px; }
+      header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+      h1 { margin: 0; font-size: 1.5rem; letter-spacing: -0.02em; }
+      p.sub { margin: 4px 0 0; color: #93a4bf; font-size: 0.92rem; }
+      a { color: #38bdf8; text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      .player { background: #0f1623; border: 1px solid #22304a; border-radius: 14px; padding: 12px; }
+      video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 10px; }
+      .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+      .links a { padding: 8px 13px; border: 1px solid #22304a; border-radius: 9px; background: #151e30; color: #e6edf7; font-size: 0.88rem; font-weight: 600; }
+      .chapters { margin-top: 22px; background: #0f1623; border: 1px solid #22304a; border-radius: 14px; padding: 14px 18px; }
+      .chapters h2 { margin: 0 0 8px; font-size: 1rem; }
+      ol { margin: 0; padding-left: 20px; color: #cbd5e1; font-size: 0.9rem; line-height: 1.8; }
+      .note { margin-top: 16px; color: #93a4bf; font-size: 0.82rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <h1>QuietYield Desk — Narrated Demo</h1>
+          <p class="sub">Compliant private yield &amp; treasury desk on BNB Chain · 0xbow Privacy Pools v2 · 1:44 · 1280×720</p>
+        </div>
+        <a href="https://quietyield-desk.netlify.app/">← Back to the live app</a>
+      </header>
+      <div class="player">
+        <video controls preload="metadata" playsinline poster="/demo-poster.png">
+          <source src="/demo.mp4" type="video/mp4" />
+          Your browser does not support HTML5 video. <a href="/demo.mp4">Download demo.mp4</a>.
+        </video>
+      </div>
+      <div class="links">
+        <a href="https://quietyield-desk.netlify.app/">Live App</a>
+        <a href="https://quietyield-desk.netlify.app/demo.mp4">Direct MP4</a>
+        <a href="https://github.com/ykoviaac/quietyield-desk">GitHub Repo</a>
+      </div>
+      <section class="chapters">
+        <h2>Chapters</h2>
+        <ol>
+          <li>0:00 — QuietYield Desk overview: private B2B invoicing, shielded splits, ppUSDT yield routing</li>
+          <li>0:22 — The problem and Privacy Pools v2 architecture: Entrypoint, PoolVault, ASPRegistry, ragequit</li>
+          <li>0:54 — Live app walkthrough: wallet-derived keys, shielded split, ppUSDT route, live ASP panel</li>
+          <li>1:21 — Verified live BNB mainnet proof (6/6 checks), one-command verification, and roadmap</li>
+        </ol>
+      </section>
+      <p class="note">App screenshots were captured from the local production build on Dec 26, 2026. The desk reads live BNB mainnet ASP registry state; shielded notes, splits, and ppUSDT yield are modeled in the browser and the app does not submit pool transactions yet. The SHA-256 receipt records live registry state and is not a zero-knowledge inclusion proof.</p>
+    </main>
+  </body>
+</html>
